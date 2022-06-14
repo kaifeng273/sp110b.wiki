@@ -8,6 +8,6 @@ gcc svd1.c -o svd1 -lgsl -lblas
 ```
 yum install gsl-devel
 yum install libblas-devel  // 對矩陣處理
-
 yum install sqlite-devel  // 使用資料庫
+
 ```
